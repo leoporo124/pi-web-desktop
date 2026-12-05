@@ -1,0 +1,8 @@
+version: 0.1.18
+files:
+  - url: "https://github.com/leoporo124/pi-web-desktop/releases/download/v0.1.18/Pi-Web-0.1.18-windows-x64-setup.exe"
+    sha512: 3c/h+U+2FazaHWR71sfWwciZ4oFqNOR5kEx/tzzhs9ftUh67ZmWTujNnMd8thCyzt66eLgioH3SGATUE56ci6Q==
+    size: 114247045
+path: "https://github.com/leoporo124/pi-web-desktop/releases/download/v0.1.18/Pi-Web-0.1.18-windows-x64-setup.exe"
+sha512: 3c/h+U+2FazaHWR71sfWwciZ4oFqNOR5kEx/tzzhs9ftUh67ZmWTujNnMd8thCyzt66eLgioH3SGATUE56ci6Q==
+releaseDate: "2026-12-05T02:24:56.946Z"

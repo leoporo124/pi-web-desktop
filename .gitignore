@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.smoke-data/
+*.log
+dev-app-update.yml
+frontend/node_modules/
+frontend/dist/
+
+# Local verification records and generated files
+/ACCEPTANCE.md
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.tmp
+*.bak
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+auth.json
+credentials.json
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
